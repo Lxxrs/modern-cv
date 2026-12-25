@@ -18,6 +18,7 @@
       username: "john.42",
       link: "https://signal.me/#eu/example",
     ),
+    matrix: "@john:matrix.org",
     bluesky: "ptsou.bsky.social",
     mastodon: "devpaul",
     codeberg: "ptsou",

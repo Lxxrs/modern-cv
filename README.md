@@ -129,6 +129,7 @@ The `author` option of both `resume` and `coverletter` accepts the following fie
 | `twitter`   | `https://twitter.com/<value>`                       | The value with a leading `@`                                                                                                       |
 | `telegram`  | `https://t.me/<value>`                              | The value with a leading `@`                                                                                                       |
 | `signal`    | The `link` field, if set                            | The `username` field, or the value if it is a plain string                                                                         |
+| `matrix`    | `https://matrix.to/#/<value>`                       | The value                                                                                                                          |
 | `bluesky`   | `https://bsky.app/profile/<value>`                  | The value with a leading `@`                                                                                                       |
 | `mastodon`  | `https://mastodon.social/@<value>`                  | The value with a leading `@`                                                                                                       |
 | `scholar`   | `https://scholar.google.com/citations?user=<value>` | The author's full name                                                                                                             |
@@ -141,6 +142,8 @@ The cover letter additionally supports `credentials` (a string, appended to the 
 `mastodon` always links to `mastodon.social`. For an account on another server, use a `custom` entry instead.
 
 `signal` takes either a username string, shown without a link, or a dictionary with a `username` and an optional `link` field. A Signal username can't be turned into a link, so to make the entry clickable, set `link` to the username link you can copy in the Signal app: `signal: (username: "you.42", link: "https://signal.me/#eu/…")`.
+
+`matrix` takes your full Matrix ID including the server, e.g. `@you:matrix.org`.
 
 `custom` is an array of dictionaries, each with a required `text` field and optional `icon` (any Font Awesome icon name) and `link` fields. Use it for platforms without a dedicated field, such as a self-hosted Forgejo instance or a YouTube channel.
 

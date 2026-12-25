@@ -218,6 +218,14 @@
       ),
     )
   }
+  if "matrix" in author {
+    items.push(
+      contact-entry(
+        (text: author.matrix, icon: icons.matrix, link: author.matrix),
+        link-prefix: "https://matrix.to/#/",
+      ),
+    )
+  }
   if "bluesky" in author {
     items.push(
       contact-entry(
